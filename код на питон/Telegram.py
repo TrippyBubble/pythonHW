@@ -8,10 +8,11 @@ from aiogram.filters import CommandStart
 from aiogram.types import Message, FSInputFile, ReplyKeyboardMarkup, KeyboardButton
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
-from os import path
+from os import path, getenv
 
 
-TOKEN = 'YourAPI'
+# Токен берется из файла .env (BOT_TOKEN=...), см. README
+TOKEN = getenv('BOT_TOKEN', 'YourAPI')
 needs = FSInputFile(path.join('data', 'Screenshot 2025-01-14 at 02.11.09.png'))
 
 
