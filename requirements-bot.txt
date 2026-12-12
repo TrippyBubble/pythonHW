@@ -1,0 +1,17 @@
+# Минимальные зависимости для запуска бота и пайплайна (python run.py)
+# Python 3.10–3.12
+aiogram==3.13.1
+pandas==2.2.3
+numpy==1.26.4
+rdkit==2024.3.5
+PubChemPy==1.0.4
+prefect==3.1.12
+matplotlib==3.9.2
+seaborn==0.13.2
+scipy==1.14.1
+watchdog==6.0.0
+python-dotenv==1.0.1
+# версии, с которыми работает prefect 3.1.12 (как в requirements.txt)
+fastapi==0.115.6
+pydantic==2.9.2
+pydantic-settings==2.7.1
